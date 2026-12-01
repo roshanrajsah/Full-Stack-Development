@@ -4,17 +4,19 @@
     padding: 0;
     box-sizing: border-box;
 }
-    
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f4f6f9;
     color: #333;
     line-height: 1.6;
 }
+
 .site-header {
     background-color: #102a43;
     padding: 20px 8%;
 }
+
 nav {
     display: flex;
     justify-content: space-between;
@@ -22,6 +24,7 @@ nav {
     flex-wrap: wrap;
     gap: 20px;
 }
+
 .logo {
     color: white;
     font-size: 10px;
@@ -32,6 +35,7 @@ nav {
 .logo span {
     color: #f4b400;
 }
+
 .navigation {
     display: flex;
     flex-direction: row;
@@ -52,12 +56,37 @@ nav {
 .navigation a:hover {
     color: #f4b400;
 }
+
 main {
     padding: 40px 8%;
 }
+
 .videos {
     display: flex;
-    }
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.videos figure {
+    flex: 1;
+    min-width: 0;
+}
+
+.videos figure img {
+    width: 70%;
+    max-width: 550px;
+    height: auto;
+}
+
+.videos video {
+    flex: 1;
+    width: 100%;
+    max-width: 640px;
+    height: auto;
+}
+
 section {
     background-color: white;
     padding: 25px;
@@ -65,6 +94,7 @@ section {
     border-radius: 10px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
 }
+
 h1 {
     color: #102a43;
     font-size: 32px;
@@ -80,19 +110,58 @@ h3 {
     color: #2874a6;
     margin-bottom: 10px;
 }
+
 p {
     margin-bottom: 12px;
     font-size: 16px;
 }
-.course-container{
-    display:flex;
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
     margin-bottom: 20px;
-    gap: 10px;
 }
+
+.course-container article {
+    background-color: #f4f6f9;
+    padding: 20px;
+    margin-top: 15px;
+    border-left: 4px solid #2874a6;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.course-container article h3 {
+    color: #2874a6;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.course-container article p {
+    color: #333;
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.course-container article img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
 figure {
     margin-top: 10px;
     text-align: center;
 }
+
 figure img {
     width: 70%;
     max-width: 550px;
@@ -106,6 +175,7 @@ figcaption {
     margin-top: 10px;
     font-style: italic;
 }
+
 article {
     background-color: #f4f6f9;
     padding: 20px;
@@ -113,6 +183,7 @@ article {
     border-left: 4px solid #2874a6;
     border-radius: 6px;
 }
+
 aside {
     background-color: #102a43;
     color: white;
@@ -133,6 +204,7 @@ aside ul {
 aside li {
     margin-bottom: 12px;
 }
+
 footer {
     background-color: #102a43;
     color: white;
@@ -142,6 +214,7 @@ footer {
     justify-content: center;
     align-items: center;
 }
+
 #contact {
     grid-column: 1;
 }
@@ -160,6 +233,14 @@ footer {
 
     .content {
         grid-template-columns: 1fr;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .course-container article img {
+        height: auto;
     }
 
     aside {
